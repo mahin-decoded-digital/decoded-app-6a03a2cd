@@ -1,0 +1,57 @@
+/**
+ * theme.css — pre-written by the design pipeline (server-controlled).
+ *
+ * Tier: calm-clinical
+ * Mode: light (default)
+ * Primary source: tier-fallback
+ * Accent source:  tier-fallback
+ * Tier origin:    idea-keywords
+ *
+ * This file overrides EVERY semantic shadcn variable so the brand hue
+ * carries through cards, borders, muted surfaces, focus rings, and
+ * sidebars — not just the primary CTA. Loaded AFTER index.css so the
+ * cascade picks these values.
+ *
+ * Format: shadcn space-separated HSL ("H S% L%"), read via
+ * `hsl(var(--primary))` in Tailwind utilities.
+ */
+
+:root {
+  --background: 155 12% 99%;
+  --foreground: 155 25% 8%;
+  --card: 0 0% 100%;
+  --card-foreground: 155 25% 8%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 155 25% 8%;
+  --primary: 155 30% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 230 22.5% 95%;
+  --secondary-foreground: 230 30% 22%;
+  --muted: 155 12% 96%;
+  --muted-foreground: 155 12% 42%;
+  --accent: 230 15% 92%;
+  --accent-foreground: 230 35% 22%;
+  --border: 155 12% 91%;
+  --input: 155 12% 91%;
+  --ring: 155 30% 45%;
+}
+
+.dark {
+  --background: 155 10% 9%;
+  --foreground: 155 18% 96%;
+  --card: 155 12% 12%;
+  --card-foreground: 155 18% 96%;
+  --popover: 155 12% 12%;
+  --popover-foreground: 155 18% 96%;
+  --primary: 155 30% 51%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 230 15% 16%;
+  --secondary-foreground: 230 30% 92%;
+  --muted: 155 10% 18%;
+  --muted-foreground: 155 16% 65%;
+  --accent: 230 12.5% 18%;
+  --accent-foreground: 230 30% 92%;
+  --border: 155 12% 22%;
+  --input: 155 12% 22%;
+  --ring: 155 30% 51%;
+}
